@@ -1,0 +1,14 @@
+{
+  "name": "paintstrike-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor do modo Online 1v1 do Paintstrike (Node puro, sem dependências)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node ../test_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
